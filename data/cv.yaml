@@ -140,7 +140,7 @@ awards:
 # Reviewing and lab service, shown in this order.
 service:
   - label: "2027 Reviewer"
-    text: "ICLR"
+    text: "ICLR, ICML"
 
   - label: "2026 Reviewer"
     text: "ICLR, ICML, ACL ARR (January), NeurIPS, COLM"
