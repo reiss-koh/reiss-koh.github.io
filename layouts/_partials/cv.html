@@ -93,7 +93,10 @@
     {{- end }}
     {{- with $mentees }}
     <div class="part">
-      <h3 id="mentoring">Undergraduate Mentoring</h3>
+      <div class="mentoring-heading">
+        <h3 id="mentoring">Undergraduate Mentoring</h3>
+        {{ with site.GetPage "/mentoring" }}<a class="apply" href="{{ .RelPermalink }}">Apply</a>{{ end }}
+      </div>
       <ul class="rows rows-wide">
         {{- range . }}
         <li>{{ with .label }}<span class="key">{{ . }}</span>{{ end }}<div>{{ .text }}</div></li>

@@ -292,6 +292,24 @@ a.quiet:hover,
 .part + .part { margin-top: 2rem; }
 .part .prose { font-size: .95rem; }
 
+.mentoring-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .75rem;
+  margin-bottom: .65rem;
+}
+.mentoring-heading h3 { margin: 0; }
+.apply {
+  padding: .2rem .7rem;
+  border: 1px solid var(--underline);
+  border-radius: .35rem;
+  font-size: .85rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.apply:hover { background: var(--hover); }
+
 /* 7. Rows: News and CV lists (date | text) ------------------------------- */
 .rows { list-style: none; margin: 0; padding: 0; font-size: .95rem; }
 
