@@ -13,7 +13,7 @@ Your interests should overlap with at least one of mine.
 4. Pre-training, mid-training, and post-training for agents, including long- and infinite-horizon tasks, multi-turn interactions, tool use, proactive agents, and agent swarms
 5. Automated optimization of ML systems across kernels, schedulers, infrastructure, and distributed accelerators
 
-We’ll be a good fit if these statements sound like you.
+We’ll be a good fit if some of these sound like you.
 
 1. You want to publish at a machine learning conference such as NeurIPS.
 2. You care deeply about people and want to make the world better by advancing the frontiers of research.
