@@ -8,8 +8,8 @@ Please apply directly for a Research Intern position through my [advisor](https:
 Your interests should overlap with at least one of mine.
 
 1. Superintelligence and recursive self-improvement
-2. Language foundation models, including architecture, scaling, and the stages from pre-training through post-training
-3. Weight space programming, model merging, and the Platonic representation hypothesis
+2. Language foundation models, including architecture, scaling, from pre-training through post-training
+3. Weight space programming, model merging, and the platonic representation hypothesis
 4. Pre-training, mid-training, and post-training for agents, including long- and infinite-horizon tasks, multi-turn interactions, tool use, proactive agents, and agent swarms
 5. Automated optimization of ML systems across kernels, schedulers, infrastructure, and distributed accelerators
 
