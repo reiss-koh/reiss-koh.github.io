@@ -17,7 +17,7 @@ We’ll be a good fit if some of these sound like you.
 
 1. You want to publish at a machine learning conference such as NeurIPS.
 2. You care deeply about people and want to make the world better by advancing the frontiers of research.
-3. You’re self-motivated and dedicated to research full-time.
+3. You’re self-motivated and dedicated full time to make an impact.
 4. You have a strong foundation in computer science, mathematics, and statistics.
 
 If this sounds like you, feel free to [email me](mailto:reiss.koh@gmail.com) or [message me on LinkedIn](https://www.linkedin.com/in/reisskoh/) for a quick chat.
