@@ -15,7 +15,7 @@ Your interests should overlap with at least one of mine.
 
 We’ll be a good fit if some of these sound like you.
 
-1. You want to publish at a machine learning conference such as NeurIPS.
+1. You want to publish at an ML conference such as NeurIPS.
 2. You care deeply about people and want to make the world better by advancing the frontiers of research.
 3. You’re self-motivated and dedicated full time to make an impact.
 4. You have a strong foundation in computer science, mathematics, and statistics.
