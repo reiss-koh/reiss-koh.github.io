@@ -20,4 +20,6 @@ We’ll be a good fit if some of these sound like you.
 3. You’re self-motivated and dedicated full time to make an impact.
 4. You have a strong foundation in computer science, mathematics, and statistics.
 
-If this sounds like you, feel free to [email me](mailto:reiss.koh@gmail.com) or [message me on LinkedIn](https://www.linkedin.com/in/reisskoh/) for a quick chat.
+If a few of these sound like you, feel free to [email me](mailto:reiss.koh@gmail.com) or [message me on LinkedIn](https://www.linkedin.com/in/reisskoh/) for a quick chat.
+
+Thank you!
