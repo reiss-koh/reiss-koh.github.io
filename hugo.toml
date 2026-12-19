@@ -13,6 +13,8 @@ enableRobotsTXT = true
   enable = true
 
 [params]
+  # Public site token from Cloudflare Web Analytics' manual installation snippet.
+  cloudflareWebAnalyticsToken = "de7bb508048144ff83206d316b89619b"
   # How many news items to show before the "older news" toggle.
   newsVisible = 8
   # Emoji at the end of news items: true shows them, false hides them.
