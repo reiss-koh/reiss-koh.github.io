@@ -95,7 +95,7 @@
     <div class="part">
       <div class="mentoring-heading">
         <h3 id="mentoring">Undergraduate Mentoring</h3>
-        {{ with site.GetPage "/mentoring" }}<a class="compact-button" href="{{ .RelPermalink }}">Apply</a>{{ end }}
+        {{ with site.GetPage "/mentoring" }}<a class="apply" href="{{ .RelPermalink }}">Apply</a>{{ end }}
       </div>
       <ul class="rows rows-wide">
         {{- range . }}

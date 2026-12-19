@@ -300,7 +300,7 @@ a.quiet:hover,
   margin-bottom: .65rem;
 }
 .mentoring-heading h3 { margin: 0; }
-.compact-button {
+.apply {
   padding: .2rem .7rem;
   border: 1px solid var(--underline);
   border-radius: .35rem;
@@ -308,12 +308,7 @@ a.quiet:hover,
   font-weight: 600;
   text-decoration: none;
 }
-.compact-button:hover { background: var(--hover); }
-
-.traffic-table { border-collapse: collapse; }
-.traffic-table th, .traffic-table td { padding: .3rem 1rem .3rem 0; text-align: left; }
-.traffic-table tbody th { font-weight: normal; }
-.traffic-table th:last-child, .traffic-table td { text-align: right; font-variant-numeric: tabular-nums; }
+.apply:hover { background: var(--hover); }
 
 /* 7. Rows: News and CV lists (date | text) ------------------------------- */
 .rows { list-style: none; margin: 0; padding: 0; font-size: .95rem; }
